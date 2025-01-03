@@ -1,4 +1,4 @@
-## Lightweight engine to run distributed computing
+## Description
 
 **Zefiro** – a fast and resource-efficient engine with native Kubernetes support and a simple, scalable system for creating and running pipelines.
 
