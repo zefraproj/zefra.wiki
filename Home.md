@@ -1,6 +1,6 @@
 ## Description
 
-**Zefiro** – a fast and resource-efficient engine with native Kubernetes support and a simple, scalable system for creating and running pipelines.
+**Zefiro** — a fast, efficient engine with native Kubernetes support and a simple, scalable pipeline system.
 
 > **Zephyr** (*Italian: **zefiro***) is a word of Greek origin meaning "spring breeze" or "gentle west wind." In Ancient Greek mythology, Zephyr was the god of the west wind, soft and warm.
 
