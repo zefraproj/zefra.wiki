@@ -11,7 +11,7 @@ Pipeline descriptions are based on the [Common Workflow Language](https://www.co
 
 ## Architecture
 
-![image](https://github.com/user-attachments/assets/3685fe39-b55a-4a47-9bac-6109f9f3edee)
+![image](https://github.com/user-attachments/assets/4093941b-f1d3-4745-9717-a7e407637d66)
 
 ## Features
 
