@@ -19,7 +19,7 @@ Pipeline descriptions are based on the [Common Workflow Language](https://www.co
 - Support for all cloud storage providers (AWS, Google Cloud, Azure, and others) as well as local storage.
 - Ability to run both containerized tools and scripts.  
 - A simple and scalable system for linking tools into pipelines.  
-- Workflow templates with parameterization via Jinja2.  
-- An intuitive and user-friendly graphical interface.  
+- Workflow templates with parameterization via Jinja2.
+- An intuitive and user-friendly graphical interface.
 - Integration with logging and monitoring systems like [OpenSearch](https://opensearch.org) and [Prometheus](https://prometheus.io).  
-- A convenient and straightforward API, implemented with [gRPC](https://grpc.io/).  
+- A convenient and straightforward RESTful API.
